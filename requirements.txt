@@ -1,0 +1,24 @@
+# Core Telegram Bot Library
+python-telegram-bot==20.7
+
+# Database
+psycopg2-binary==2.9.9
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# QR Code Generation
+qrcode[pil]==7.4.2
+Pillow==10.2.0
+
+# URL Validation
+validators==0.22.0
+
+# CSV Processing
+pandas==2.1.4
+
+# Short Code Generation
+shortuuid==1.0.11
+
+# Date/Time
+python-dateutil==2.8.2
