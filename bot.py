@@ -16,7 +16,7 @@ Features:
 - UTM parameter builder
 - Bulk link creation
 - Click notifications
-- Statistics export
+- Statistics exports
 
 Author: Links Snap Bot Team
 Version: 1.0.0
